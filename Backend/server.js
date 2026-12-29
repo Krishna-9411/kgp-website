@@ -1,16 +1,37 @@
+require("dotenv").config();
 
-import express from "express";
-import dotenv from "dotenv";
-
-dotenv.config();
+const express = require("express");
+const cors = require("cors");
+const { pool } = require("./Config/db");
+const serviceRouter = require("./Routes/serviceRoute.js");
 
 const app = express();
-const PORT = process.env.PORT;
 
-app.get("/home", (req, res) => {
-    res.send("Welcome to my kg professional");
-});
+app.use(cors({
+    origin: "http://localhost:5172"
+}));
 
-app.listen(PORT, () => {
-    console.log(`Server is running on http://localhost:${PORT}`);
-});
+app.use(express.json());
+
+app.use("/services", serviceRouter);
+
+const PORT = process.env.PORT || 5000;
+
+async function startServer() {
+    try {
+        await pool.connect();
+
+        console.log("SQL Server connected successfully");
+
+        app.listen(PORT, () => {
+            console.log(`Server running on port ${PORT}`);
+        });
+
+    } catch (error) {
+        console.error("Database connection failed:", error);
+        process.exit(1);
+    }
+}
+
+startServer();
+
