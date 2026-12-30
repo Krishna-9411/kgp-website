@@ -1,24 +1,19 @@
-import { Link, Outlet } from "react-router-dom";
+import { Outlet } from "react-router-dom";
+import Header from "../components/Header";
 
 function MainLayout() {
     return (
         <>
-            <header>
-                <nav>
-                    <Link to="/">Home</Link>
-                    {" | "}
-                    <Link to="/about">About Us</Link>
-                    {" | "}
-                    <Link to="/contact">Contact Us</Link>
-                </nav>
-            </header>
+            <Header />
 
             <main>
                 <Outlet />
             </main>
 
             <footer>
-                <p>KG Professionals. All rights reserved.</p>
+                <p>
+                    KG Professionals. All rights reserved.
+                </p>
             </footer>
         </>
     );

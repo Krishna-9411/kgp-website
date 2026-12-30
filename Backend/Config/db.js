@@ -20,6 +20,15 @@ const config = {
     }
 };
 
-const pool = new sql.ConnectionPool(config);
+const pool = new sql.ConnectionPool(config)
+    .connect()
+    .then(connection => {
+        console.log("SQL Server connected successfully");
+        return connection;
+    })
+    .catch(error => {
+        console.error("Database connection failed:", error);
+        throw error;
+    });
 
 module.exports = { sql, pool };

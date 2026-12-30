@@ -32,8 +32,6 @@ class ServiceController {
 
             const poolPromise = await pool;
 
-            console.log("Database connected");
-
             const result = await poolPromise.request()
                 .input('Flag', 'ServiceMaster')
                 .input('CategoryId', CategoryId)

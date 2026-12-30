@@ -1,8 +1,15 @@
 function Home() {
+
     return (
-        <div>
+        <div style={{ padding: "40px" }}>
+
             <h1>KG Professionals</h1>
-            <p>Welcome to our homepage.</p>
+
+            <p>
+                Start, Register & Grow Your Business
+                with Confidence.
+            </p>
+
         </div>
     );
 }

@@ -7,7 +7,7 @@ const serviceRouter = require("./Routes/serviceRoute.js");
 const app = express();
 
 app.use(cors({
-    origin: "http://localhost:5172"
+    origin: "http://localhost:5173"
 }));
 
 app.use(express.json());
