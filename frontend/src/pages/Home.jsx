@@ -1,16 +1,15 @@
+import Hero from "../components/Hero";
+import Benefits from "../components/Benefits";
+import ServiceSection from "../components/ServiceSection";
+
 function Home() {
 
     return (
-        <div style={{ padding: "40px" }}>
-
-            <h1>KG Professionals</h1>
-
-            <p>
-                Start, Register & Grow Your Business
-                with Confidence.
-            </p>
-
-        </div>
+        <>
+            <Hero />
+            <Benefits />
+            <ServiceSection />
+        </>
     );
 }
 

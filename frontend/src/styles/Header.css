@@ -294,3 +294,7 @@
         grid-template-columns: 1fr;
     }
 }
+
+.site-header a {
+    text-decoration: none;
+}

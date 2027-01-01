@@ -1,0 +1,152 @@
+
+.services-section {
+    width: 100%;
+    padding: 80px 0;
+    background: #f3f4f5;
+    scroll-margin-top: 90px;
+}
+
+.services-container {
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 0 32px;
+}
+
+/* Section Heading */
+
+.services-heading {
+    max-width: 780px;
+    margin: 0 auto 40px;
+    text-align: center;
+}
+
+.services-eyebrow {
+    display: block;
+    color: #2563eb;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+}
+
+.services-heading h2 {
+    font-size: clamp(28px, 3vw, 42px);
+    line-height: 1.2;
+    font-weight: 700;
+    letter-spacing: -1px;
+    color: #14243c;
+    margin: 0 0 18px;
+}
+
+.services-heading p {
+    color: #64748b;
+    font-size: 16px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* Category Tabs */
+
+.service-category-tabs {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 40px;
+}
+
+.category-tab {
+    padding: 13px 22px;
+    background: #ffffff;
+    color: #475569;
+
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.category-tab:hover {
+    border-color: #14243c;
+    color: #14243c;
+}
+
+.category-tab.active {
+    background: #14243c;
+    border-color: #14243c;
+    color: #ffffff;
+}
+
+/* Services Grid */
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.services-status {
+    text-align: center;
+    padding: 30px 0;
+    color: #64748b;
+}
+
+/* Tablet */
+
+@media (max-width: 1024px) {
+
+    .services-section {
+        padding: 60px 0;
+    }
+
+    .services-container {
+        padding: 0 24px;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .services-section {
+        padding: 48px 0;
+    }
+
+    .services-container {
+        padding: 0 16px;
+    }
+
+    .service-category-tabs {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+        margin-bottom: 28px;
+    }
+
+    .category-tab {
+        padding: 12px 8px;
+        font-size: 12px;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .services-heading {
+        margin-bottom: 28px;
+    }
+}

@@ -1,0 +1,115 @@
+
+.service-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 20px;
+    padding: 28px;
+    text-align: left;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        border-color 0.25s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    border-color: #bfdbfe;
+    box-shadow: 0 12px 30px rgba(20, 36, 60, 0.08);
+}
+
+/* Service Icon */
+
+.service-card-icon {
+    width: 64px;
+    height: 64px;
+    border-radius: 16px;
+    background: #eff6ff;
+    color: #14243c;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 24px;
+    transition: background 0.25s ease, color 0.25s ease;
+}
+
+.service-card:hover .service-card-icon {
+    background: #14243c;
+    color: #ffffff;
+}
+
+/* Typography */
+
+.service-card h3 {
+    font-size: 21px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: #14243c;
+    margin: 0 0 12px;
+}
+
+.service-card p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #64748b;
+    margin: 0 0 24px;
+}
+
+/* Learn More */
+
+.service-card-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    width: 100%;
+    margin-top: auto;
+    padding-top: 18px;
+
+    border-top: 1px solid #e5e7eb;
+    font-size: 14px;
+    font-weight: 600;
+    color: #2563eb;
+    text-decoration: none;
+}
+
+.service-card-link:hover {
+    color: #14243c;
+}
+
+.service-card-link svg {
+    transition: transform 0.25s ease;
+}
+
+.service-card-link:hover svg {
+    transform: translateX(4px);
+}
+
+@media (max-width: 600px) {
+    .service-card {
+        padding: 22px;
+    }
+
+    .service-card h3 {
+        font-size: 18px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .service-card,
+    .service-card-icon,
+    .service-card-link svg {
+        transition: none;
+    }
+
+    .service-card:hover,
+    .service-card-link:hover svg {
+        transform: none;
+    }
+}

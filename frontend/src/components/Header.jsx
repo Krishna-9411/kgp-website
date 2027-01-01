@@ -105,7 +105,7 @@ function Header() {
 
                                                         <Link
                                                             key={service.ServiceId}
-                                                            to={`/services/${service.Slug}`}
+                                                            to={`/services/${service.slug}`}
                                                             onClick={closeMenu}
                                                         >
                                                             {service.ServiceName}
